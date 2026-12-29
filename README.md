@@ -33,18 +33,31 @@ We tested on firmware 12.50 with GoldHEN 2.4b18.14, on a normal PS4. On another 
 
 ## What it can't do yet
 
-Video playback is next. Also missing:
+## New in 1.30
 
-- Watching other people's streams
-- Camera
-- Sending files, apart from PS4 screenshots and voice messages
-- Forum channels and stages
-- The member list of a server
-- Bot commands and polls
-- Chinese, Japanese and Korean letters
+| Area | What was added |
+|---|---|
+| Chat | Video player, file sending, GIF search while typing, server emojis, forwarding, polls, pins, forums, threads, group chats |
+| Calls | Watching streams and cameras, call page on L3 |
+| Servers | Member list in role order, search filters, moderation, invites, rules, muting |
+| Typing | Controller keyboard with more languages and suggestions |
+| Your look | Profile editor, custom typing indicators, 36 app icons with loading screens |
+| Console | Save to the PS4 Gallery, 4 quick wheels with 84 actions, Start With the PS4 switch |
 
-The full list is in #not-in-yet on the server.
+### Fixed
 
+- Discord staying off in every game after one crash
+- Missing call sound where the overlay is off
+- PS4 Pro screen layout
+- Notifications vanishing early and timed mutes that never ended
+- Missing typing indicators in servers
+- Slow or restarting GIFs, and stutters while pictures load
+- Upside down cameras and a crash when closing videos
+- The PS4 menu icon not changing
+
+### Not in yet
+
+Bot commands, stages and your own camera. Some games can still close early on some consoles.
 ## Before you install
 
 OrbisCord is experimental and it isn't made by Discord. Discord doesn't allow unofficial apps and it can limit or close an account, so please keep your main one out of it.
