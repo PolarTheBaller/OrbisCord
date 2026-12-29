@@ -8,7 +8,7 @@ Hold L3 + R3 and it opens. Hold them again and you're back playing, still in you
 
 **Download:** only in our Discord server, https://discord.gg/dxEephZ65k
 
-**Video:** https://x.com/PolarTheBaller/status/2136682225647366299
+**Video:** https://x.com/PolarTheBaller/status/2137970947172749426
 
 There is no .pkg on this page. If you find one on another site or somebody DMs it to you, it isn't ours, and a changed copy could steal your Discord login.
 
@@ -22,16 +22,7 @@ There is no .pkg on this page. If you find one on another site or somebody DMs i
 - PS4 screenshots straight to a chat
 - Search, profiles and friend requests
 - 40 themes, or your own colours
-- Arabic, right to left
-
-## What you need
-
-- A jailbroken PS4 with GoldHEN
-- A second Discord account
-
-We tested on firmware 12.50 with GoldHEN 2.4b18.14, on a normal PS4. On another firmware Discord may not open inside games. PS4 Pro is untested.
-
-## What it can't do yet
+- Arabic (right to left), Chinese, Japanese and Korean
 
 ## New in 1.30
 
@@ -55,9 +46,21 @@ We tested on firmware 12.50 with GoldHEN 2.4b18.14, on a normal PS4. On another 
 - Upside down cameras and a crash when closing videos
 - The PS4 menu icon not changing
 
-### Not in yet
+## What it can't do yet
 
-Bot commands, stages and your own camera. Some games can still close early on some consoles.
+- Bot commands
+- Stages
+- Showing your own camera
+
+Some games can still close early on some consoles.
+
+## What you need
+
+- A jailbroken PS4 with GoldHEN
+- A second Discord account
+
+We tested on firmware 12.50 with GoldHEN 2.4b18.14, on a normal PS4. One person told us it works on their PS4 Pro. On another firmware Discord may not open inside games.
+
 ## Before you install
 
 OrbisCord is experimental and it isn't made by Discord. Discord doesn't allow unofficial apps and it can limit or close an account, so please keep your main one out of it.
